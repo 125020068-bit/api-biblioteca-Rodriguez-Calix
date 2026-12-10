@@ -4,7 +4,7 @@ API REST de biblioteca desarrollada con Node.js, Express, Supabase (PostgreSQL) 
 
 ## Integrantes
 - Kellyn Jolibeth Rodríguez Flores
-- Katherin Estefani Cárdenas Calix
+- Katherin Estefani Cardenas Calix
 
 ## Enlaces del proyecto
 - Sitio en Netlify / Swagger UI: https://api-biblioteca-rodriguez-calix.netlify.app/docs/
